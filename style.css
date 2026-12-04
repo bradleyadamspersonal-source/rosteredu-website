@@ -1,0 +1,329 @@
+
+/* =====================================
+   ROSTEREDU - WEBSITE STYLESHEET
+===================================== */
+
+:root {
+    --green: #328b58;
+    --blue: #1682a5;
+    --dark: #17232b;
+    --text: #45535c;
+    --light: #f5f7f8;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--dark);
+    background: var(--white);
+    line-height: 1.7;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* NAVIGATION */
+
+.header {
+    height: 88px;
+    background: var(--white);
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #e9edef;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    width: 185px;
+    height: auto;
+    display: block;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #43515a;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: var(--blue);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 590px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(15, 32, 40, 0.88), rgba(15, 32, 40, 0.35)),
+        url("images/rosteredu-banner.webp") center / cover no-repeat;
+    color: var(--white);
+}
+
+.hero-content {
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+.eyebrow {
+    display: block;
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero .eyebrow {
+    color: #80d6a2;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.12;
+    max-width: 750px;
+    margin-bottom: 24px;
+    letter-spacing: -1.5px;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #e0e8eb;
+    max-width: 600px;
+    margin-bottom: 32px;
+}
+
+/* BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+.primary {
+    background: var(--green);
+    color: var(--white);
+}
+
+.primary:hover {
+    background: #277346;
+    transform: translateY(-2px);
+}
+
+.secondary {
+    border: 1px solid rgba(255,255,255,0.7);
+    color: var(--white);
+}
+
+.secondary:hover {
+    background: var(--white);
+    color: var(--dark);
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 95px 0;
+}
+
+.section h2 {
+    font-size: clamp(29px, 4vw, 40px);
+    letter-spacing: -1px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.section p {
+    color: var(--text);
+    max-width: 760px;
+    font-size: 16px;
+}
+
+/* INTRODUCTION */
+
+.intro {
+    background: var(--white);
+}
+
+/* SERVICES */
+
+.services {
+    background: var(--light);
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 42px;
+}
+
+.service-card {
+    background: var(--white);
+    padding: 32px;
+    border: 1px solid #e8edef;
+    border-top: 3px solid var(--green);
+    transition: transform 0.2s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-number {
+    display: block;
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.service-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    font-size: 14px;
+}
+
+/* CAREERS */
+
+.careers {
+    background: #edf3f5;
+}
+
+.careers-content {
+    padding: 15px 0;
+}
+
+.careers .button {
+    margin-top: 28px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--white);
+}
+
+.contact-email {
+    display: inline-block;
+    margin-top: 22px;
+    color: var(--blue);
+    font-weight: 700;
+    font-size: 17px;
+}
+
+.contact-email:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+
+.footer {
+    background: var(--dark);
+    color: #d6e0e4;
+    padding: 35px 0;
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer img {
+    width: 45px;
+    height: auto;
+}
+
+.footer p {
+    font-size: 12px;
+    color: #b7c4ca;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 800px) {
+    .header {
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .nav-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero {
+        min-height: 520px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
