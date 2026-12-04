@@ -86,7 +86,7 @@ nav a:hover {
     align-items: center;
     background:
         linear-gradient(90deg, rgba(15, 32, 40, 0.88), rgba(15, 32, 40, 0.35)),
-        url("images/rosteredu-banner.webp") center / cover no-repeat;
+        url("images/rosteredu-banner.png") center / cover no-repeat;
     color: var(--white);
 }
 
